@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#D4C5F4"
+    tools:context=".MainActivity3">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="16dp"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="0dp"
+        app:cardBackgroundColor="@android:color/white"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="24dp">
+
+            <TextView
+                android:text="Destination"
+                android:textColor="#4A5568"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"/>
+
+            <EditText
+                android:id="@+id/destination_field"
+                android:hint="e.g., Italy, Switzerland"
+                android:background="#F7F7F7"
+                android:padding="16dp"
+                android:textColor="#1A1A1A"
+                android:textColorHint="#A0AEC0"
+                android:textSize="16sp"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginBottom="14dp"/>
+            <TextView
+                android:text="Transportation"
+                android:textColor="#4A5568"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"/>
+
+            <RadioGroup
+                android:id="@+id/transport_group"
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp">
+
+                <RadioButton
+                    android:id="@+id/rb_flight"
+                    android:text="Flight"
+                    android:textColor="#2D3748"
+                    android:textSize="15sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <RadioButton
+                    android:id="@+id/rb_cruise"
+                    android:text="Cruise"
+                    android:textColor="#2D3748"
+                    android:textSize="15sp"
+                    android:layout_marginStart="20dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <RadioButton
+                    android:id="@+id/rb_road"
+                    android:text="Road Trip"
+                    android:textColor="#2D3748"
+                    android:textSize="15sp"
+                    android:layout_marginStart="20dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+            </RadioGroup>
+
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                android:weightSum="2">
+
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp">
+
+                    <TextView
+                        android:text="Start Date"
+                        android:textColor="#4A5568"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"/>
+
+                    <EditText
+                        android:id="@+id/start_date"
+                        android:hint="Select date"
+                        android:focusable="false"
+                        android:background="#F7F7F7"
+                        android:padding="16dp"
+                        android:textSize="15sp"
+                        android:textColorHint="#A0AEC0"
+                        android:layout_width="match_parent"
+                        android:layout_height="56dp"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp">
+
+                    <TextView
+                        android:text="End Date"
+                        android:textColor="#4A5568"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"/>
+
+                    <EditText
+                        android:id="@+id/end_date"
+                        android:hint="Select date"
+                        android:focusable="false"
+                        android:background="#F7F7F7"
+                        android:padding="16dp"
+                        android:textSize="15sp"
+                        android:textColorHint="#A0AEC0"
+                        android:layout_width="match_parent"
+                        android:layout_height="56dp"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <TextView
+                android:text="Price"
+                android:textColor="#4A5568"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"/>
+
+            <EditText
+                android:id="@+id/price_field"
+                android:hint="Enter estimated cost"
+                android:inputType="number"
+                android:background="#F7F7F7"
+                android:padding="16dp"
+                android:textSize="16sp"
+                android:textColorHint="#A0AEC0"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:text="Description"
+                android:textColor="#4A5568"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"/>
+
+            <EditText
+                android:id="@+id/description_field"
+                android:hint="Add notes or details about your trip"
+                android:background="#F7F7F7"
+                android:padding="16dp"
+                android:minHeight="70dp"
+                android:gravity="top"
+                android:textSize="16sp"
+                android:textColorHint="#A0AEC0"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"/>
+
+            <Button
+                android:id="@+id/btn_add_trip"
+                android:text="Add Trip"
+                android:textAllCaps="false"
+                android:textColor="@android:color/white"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:backgroundTint="#9B7EDE"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                app:cornerRadius="16dp"/>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
